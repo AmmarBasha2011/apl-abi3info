@@ -1,20 +1,20 @@
 {
-  "name": "abi3info",
-  "package": "abi3info",
-  "version": "1.0.0",
-  "title": "مكتبة abi3info — مكتبة abi3info للغة APL للغة APL",
-  "description": "مكتبة abi3info للغة APL. كلمات عربية للغة APL تلف حزمة abi3info.",
-  "entry": "abi3info_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "abi3info"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "abi3info"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-abi3info"
+ "name": "abi3info",
+ "package": "abi3info",
+ "version": "1.0.0",
+ "title": "مكتبة abi3info للغة APL",
+ "description": "مكتبة abi3info للغة APL. كلمات عربية للغة APL تلف حزمة abi3info.",
+ "entry": "abi3info_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "abi3info"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "abi3info"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-abi3info"
 }
